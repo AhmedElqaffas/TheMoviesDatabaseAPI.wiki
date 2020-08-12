@@ -1,0 +1,1 @@
+This android application is based on TheMovieDatabase API. It enables Users to view popular/top-rated movies and shows, search for  movies and shows by name, and view their details.
